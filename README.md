@@ -4,6 +4,16 @@
 
 ### Software Architect · Senior Full-Stack Engineer · AI Systems Builder
 
+
+### 🏆 Toptal — Top 3% Talent
+
+Proud to be part of the Toptal Talent Network.
+
+[![Toptal](https://img.shields.io/badge/Toptal-Top%203%25%20Talent-204ECF?style=for-the-badge)](https://www.toptal.com/developers/resume/arsum-elahi1#8ZM8aM)
+
+**Full-Stack Engineering | AI Solutions | Software Architecture**
+
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=780&lines=Building+software+that+solves+real+problems;Architecting+scalable+SaaS+platforms;Shipping+AI-powered+products+to+production;From+business+requirements+to+reliable+systems" alt="Animated engineering focus" />
 
 **10+ years turning complex requirements into practical, production-ready software.**
